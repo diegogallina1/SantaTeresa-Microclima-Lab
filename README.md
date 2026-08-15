@@ -1,7 +1,6 @@
 # SantaTeresa-Microclima-Lab
 
-Analise de dados do microclima de Santa Teresa (ES) a partir das series historicas do INMET,
-com foco no vale onde fica o campus do IFES.
+Analise de dados do microclima de Santa Teresa (ES) a partir das series historicas do INMET/INCAPER
 
 O projeto junta duas frentes: leitura ambiental e climatologica de um lado, ciencia de dados em
 Python do outro. A ideia e sair de arquivos brutos do INMET e chegar em graficos, respostas e um
@@ -9,11 +8,8 @@ previsor simples de chuva para a regiao.
 
 ## Autores
 
-* [@barushiva](https://github.com/barushiva) (IFES Santa Teresa) - criterios ambientais, interpretacao climatologica e validacao dos resultados
+* [@barushiva](https://github.com/barushiva) (IFES Santa Teresa) - criterios ambientais, interpretacao climatologica e validação dos resultados
 * [@diegogallina1](https://github.com/diegogallina1) - engenharia de dados, analise e codigo
-
-O repositorio fica hospedado em `github.com/diegogallina1/SantaTeresa-Microclima-Lab`, com
-[@barushiva](https://github.com/barushiva) como colaborador com permissao de escrita.
 
 ## Perguntas que o projeto responde
 
