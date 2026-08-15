@@ -1,0 +1,16 @@
+# Dados brutos do INMET: pesados demais para o repositorio.
+# Cada um baixa do portal e coloca aqui.
+data/raw/*
+!data/raw/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Sistema
+.DS_Store
+Thumbs.db
