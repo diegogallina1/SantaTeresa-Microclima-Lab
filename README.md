@@ -8,8 +8,14 @@ previsor simples de chuva para a regiao.
 
 ## Autores
 
-* [@barushiva](https://github.com/barushiva) (IFES Santa Teresa) - criterios ambientais, interpretacao climatologica e validação dos resultados
-* [@diegogallina1](https://github.com/diegogallina1) - engenharia de dados, analise e codigo
+Projeto feito a quatro maos. Os dois assinam o resultado.
+
+| Quem | Frente | Responsabilidade |
+| --- | --- | --- |
+| [@barushiva](https://github.com/barushiva) | Meio ambiente e climatologia, IFES Santa Teresa | Criterios ambientais, definicao dos limites, interpretacao dos achados e validação dos resultados |
+| [@diegogallina1](https://github.com/diegogallina1) | Ciencia de dados | Leitura e limpeza dos dados, codigo dos notebooks, graficos e modelagem |
+
+A lista completa de tarefas, com o responsavel de cada uma, esta em [TAREFAS.md](TAREFAS.md).
 
 ## Perguntas que o projeto responde
 
@@ -47,11 +53,13 @@ estadual.
 ```
 SantaTeresa-Microclima-Lab/
 ├── README.md
+├── TAREFAS.md              <-- checklist por fase, com responsavel
 ├── requirements.txt
 ├── data/
-│   ├── raw/          <-- CSVs brutos do INMET (nao versionados)
-│   └── processed/    <-- serie limpa, horaria e diaria
+│   ├── raw/                <-- CSVs brutos do INMET (nao versionados)
+│   └── processed/          <-- serie limpa, horaria e diaria
 ├── notebooks/
+│   ├── 00_python_basico.ipynb
 │   ├── 01_coleta_e_limpeza.ipynb
 │   ├── 02_analise_exploratoria.ipynb
 │   └── 03_modelo_previsao.ipynb
@@ -63,6 +71,7 @@ SantaTeresa-Microclima-Lab/
 
 Um clique em cada notebook:
 
+* [00 - Python basico com dados de clima](https://colab.research.google.com/github/diegogallina1/SantaTeresa-Microclima-Lab/blob/main/notebooks/00_python_basico.ipynb) (comece por aqui, nao precisa de dados)
 * [01 - Coleta e limpeza](https://colab.research.google.com/github/diegogallina1/SantaTeresa-Microclima-Lab/blob/main/notebooks/01_coleta_e_limpeza.ipynb)
 * [02 - Analise exploratoria](https://colab.research.google.com/github/diegogallina1/SantaTeresa-Microclima-Lab/blob/main/notebooks/02_analise_exploratoria.ipynb)
 * [03 - Previsor de microclima](https://colab.research.google.com/github/diegogallina1/SantaTeresa-Microclima-Lab/blob/main/notebooks/03_modelo_previsao.ipynb)
@@ -82,14 +91,17 @@ jupyter lab
 
 ## Roadmap
 
-| Fase | Entrega |
-| --- | --- |
-| Semana 1 | Coleta dos ultimos 5 a 10 anos, limpeza e serie diaria salva em `data/processed` |
-| Semana 2 | Analise exploratoria: extremos, climatologia mensal, tendencia de umidade |
-| Semana 3 | Previsor de chuva por regra de negocio e por regressao logistica |
-| Semana 4 | README final com graficos, conclusoes e leitura ambiental dos resultados |
+| Fase | Entrega | Quem puxa |
+| --- | --- | --- |
+| Fase 0 | Ambiente pronto e notebook `00` de Python rodado ate o fim | @barushiva |
+| Semana 1 | Coleta dos ultimos 5 a 10 anos, limpeza e serie diaria salva em `data/processed` | os dois |
+| Semana 2 | Analise exploratoria: extremos, climatologia mensal, tendencia de umidade | @diegogallina1 executa, @barushiva interpreta |
+| Semana 3 | Previsor de chuva por regra de negocio e por regressao logistica | @barushiva define a regra, @diegogallina1 modela |
+| Semana 4 | README final com graficos, conclusoes e leitura ambiental dos resultados | os dois |
+
+Detalhe tarefa a tarefa em [TAREFAS.md](TAREFAS.md).
 
 ## Status
 
-Estrutura criada e funcoes de leitura prontas. Proximo passo: baixar os dados do INMET e rodar o
-notebook `01`.
+Estrutura criada, funcoes de leitura prontas e notebook de Python basico disponivel.
+Proximo passo: rodar o notebook `00`, baixar os dados do INMET e seguir para o `01`.
